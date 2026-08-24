@@ -1,13 +1,10 @@
-"""Run the Phase 1 talent pipeline on sample (or provided) inputs."""
-
 from __future__ import annotations
-
+# to add any resume.txt and job_description.txt files
 import argparse
 import json
 import sys
 from pathlib import Path
 
-# Allow running without installing the package
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
 

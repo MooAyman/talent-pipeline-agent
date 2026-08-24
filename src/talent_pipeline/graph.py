@@ -52,7 +52,6 @@ def build_graph():
 
 
 def run_pipeline(resume_text: str, job_description: str) -> dict:
-    """Invoke the compiled graph with resume and job description text."""
     app = build_graph()
     final_state = app.invoke(
         {

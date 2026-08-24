@@ -1,4 +1,4 @@
-"""Shared pipeline state and structured Pydantic models."""
+""" Structured Pydantic models and Shared pipeline state. """
 
 from __future__ import annotations
 
@@ -52,6 +52,7 @@ class SkillAnalysis(BaseModel):
         description="Candidate skills not required by the job",
     )
     score: int = Field(
+        # only use greater than or equal to 0, less than or equal to 100
         ge=0,
         le=100,
         description="Match score from 0 to 100 based on required-skill coverage",
@@ -59,7 +60,7 @@ class SkillAnalysis(BaseModel):
 
 
 class SkillComparisonResult(BaseModel):
-    """LLM structured output for skill matching (score computed in code)."""
+    """LLM structured output for skill matching (score computed in code not in LLM)."""
 
     matched: list[str] = Field(
         default_factory=list,
@@ -73,6 +74,11 @@ class SkillComparisonResult(BaseModel):
         default_factory=list,
         description="Candidate skills that are not required by the job",
     )
+
+
+
+
+
 
 
 class PipelineState(TypedDict, total=False):
@@ -92,7 +98,5 @@ class PipelineState(TypedDict, total=False):
 
     skill_analysis: Optional[dict]
 
-    # Placeholder fields for later phases
-    disposition: Optional[str]
     final_disposition: Optional[str]
     ats_payload: Optional[dict]

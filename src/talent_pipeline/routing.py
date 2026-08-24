@@ -18,7 +18,6 @@ def route_after_skill_analysis(state: PipelineState) -> str:
     skill_analysis = state.get("skill_analysis") or {}
     score = skill_analysis.get("score")
     if score is None:
-        # If we don't have a score, default to rejection.
         return "rejection"
 
     if score > 80:
