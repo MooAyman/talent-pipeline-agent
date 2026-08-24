@@ -1,0 +1,15 @@
+Job Title: Backend Engineer
+
+We are hiring a Backend Engineer to join our platform team.
+
+Requirements (non-negotiable):
+- Minimum 5 years of professional software engineering experience
+- Required skills: Python, FastAPI, PostgreSQL
+
+Nice to have:
+- LangGraph, Docker, AWS experience
+- Experience with LLMs or AI agents
+
+Responsibilities:
+- Design and maintain backend services
+- Collaborate with product and ML teams

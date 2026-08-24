@@ -1,0 +1,18 @@
+Jane Doe
+Email: jane.doe@example.com
+Phone: +1-555-0100
+
+Professional Summary
+Software engineer with 6 years of experience building backend APIs and data pipelines.
+
+Skills
+Python, FastAPI, PostgreSQL, Docker, AWS, LangChain, Git
+
+Experience
+Senior Software Engineer — Acme Corp (2021–Present)
+- Designed REST APIs serving 2M+ requests/day
+- Led migration to containerized deployments on AWS
+
+Software Engineer — Beta Labs (2019–2021)
+- Built ETL pipelines in Python
+- Collaborated with data science on model serving
