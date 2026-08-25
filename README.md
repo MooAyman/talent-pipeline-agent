@@ -229,4 +229,10 @@ With the bundled sample resume and JD (6 years experience; required skills Pytho
 - Parametrized score boundary checks (0, 49, 50, 65, 80, 81, 100)
 
 
+## Future Work
 
+- Support PDF and DOCX resumes.
+- Test with real-world CVs.
+- Process multiple CVs in one run.
+- Add a Chainlit UI.
+- Support Job Description URLs.
