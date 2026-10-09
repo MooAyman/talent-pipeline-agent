@@ -83,7 +83,8 @@ All disposition nodes (`interview`, `phone_screen`, `rejection`) flow into `ats_
 
 ```
 talent-pipeline-agent/
-├── main.py
+├── main.py                      # CLI entry point
+├── app.py                       # Streamlit UI
 ├── requirements.txt
 ├── pytest.ini
 ├── .env.example
@@ -115,6 +116,7 @@ talent-pipeline-agent/
   - `langgraph`, `langchain`, `langchain-openai`, `langchain-core`
   - `pydantic`, `python-dotenv`
   - `pytest` (for tests)
+  - `streamlit` (for the UI)
 
 
 
@@ -158,6 +160,16 @@ OPENAI_MODEL=gpt-4o-mini
 ## How to run the application
 
 With the virtual environment activated and `.env` configured:
+
+**UI (Streamlit)**
+
+```powershell
+streamlit run app.py
+```
+
+Opens a browser form: paste or upload resume and job-description `.txt` files, optionally load the bundled samples, then run the pipeline. Results show disposition, extracted candidate fields, skill analysis, and the ATS JSON payload.
+
+**CLI**
 
 ```powershell
 python main.py
@@ -234,5 +246,4 @@ With the bundled sample resume and JD (6 years experience; required skills Pytho
 - Support PDF and DOCX resumes.
 - Test with real-world CVs.
 - Process multiple CVs in one run.
-- Add a Chainlit UI.
 - Support Job Description URLs.
